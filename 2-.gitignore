@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# build output
+client/dist/
+
+# local secrets
+.env
+.env.local
+
+# database files
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+
+# logs and OS files
+*.log
+.DS_Store
